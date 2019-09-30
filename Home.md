@@ -19,9 +19,6 @@ Hi folks, Welcome to SEI Relativity. This wiki contains information, Homework, A
 
 - **Mansour AlMohsen** (Instructional Associate)
 
-## Instructional Team
-## Instructional Team
-## Instructional Team
 ## Schedule
 
 || Days | Time
