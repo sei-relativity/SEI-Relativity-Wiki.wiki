@@ -1,5 +1,3 @@
-## Schedule
-
 || Days | Time
 -- | -- | --
 Class | Sun - Thurs | 9am - 5pm 
