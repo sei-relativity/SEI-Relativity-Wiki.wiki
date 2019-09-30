@@ -1,3 +1,1 @@
-# Course Material
-## Week 1
-### Day One
+[Info](https://github.com/sei-relativity/SEI-Relativity-Wiki/wiki)
