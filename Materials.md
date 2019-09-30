@@ -2,6 +2,7 @@
 SEI RELATIVITY
 </h1>
 
+
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 1|1| NA | [Installfest](https://github.com/sei-relativity/installfest)|[CLI](https://github.com/sei-relativity/lesson-w01d01-cli)||[CLI Homework](https://github.com/sei-relativity/hw-w01d01-cli)
