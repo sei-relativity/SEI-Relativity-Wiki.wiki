@@ -2,7 +2,7 @@
 SEI RELATIVITY
 </h1>
 
-Curriculum schedule is subject to change at instructor's discretion.
+Curriculum schedule is subject to change at the instructor's discretion.
 
 ### Unit 1 (Front End Web Development)
 
@@ -16,7 +16,7 @@ Curriculum schedule is subject to change at instructor's discretion.
 
 | Week  | Topics |
 | ----- | ------ |
-| 7  | Git Workflow, ES6, AJAX  |
+| 7  | ES6 & Mordern JS, AJAX, Lighting Talks  |
 | 8  | Node, React  |
 | 9  | Project 3 |
 
@@ -24,7 +24,7 @@ Curriculum schedule is subject to change at instructor's discretion.
 
 | Week  | Topics |
 | ----- | ------ |
-| 4  | Ruby, SQL,  |
+| 4  | Git Workflow, Ruby, SQL,  |
 | 5  | Ruby on Rails, Bootstrap, Authentication  |
 | 6  | Project 2 |
 
