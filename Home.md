@@ -2,8 +2,6 @@
 SEI RELATIVITY
 </h1>
 
----
-
 Hi folks, Welcome to SEI Relativity. This wiki contains information, Homework, Assignments, Projects and Materials specific to your course.
 
 ## Instructional Team
