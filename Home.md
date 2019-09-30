@@ -2,6 +2,19 @@
 
 Hi folks, Welcome to SEI Relativity. This wiki contains information, Homeworks, Assignments, Projects and Materials specific to your course.
 
+## Instructional Team
+- **Usman Bashir** (Lead Instructor)
+
+
+- **Reem AlHarbi** (Instructional Associate)
+
+
+- **Hazim AlBlowi** (Instructional Associate)
+
+
+- **Mansour AlMohsen** (Instructional Associate)
+
+
 
 ## Curriculum Overview
 
