@@ -1,32 +1,6 @@
-# ![](https://ga-dash.s3.amazonaws.com/production/assets/logo-9f88ae6c9c3871690e33280fcf557f33.png) 
+![](https://ga-dash.s3.amazonaws.com/production/assets/logo-9f88ae6c9c3871690e33280fcf557f33.png) 
 
-# SEI Relativity
-
-Hi folks, Welcome to SEI. This wiki contains information, Homeworks, Assignments, Projects and Materials specific to your course.
-
-## Schedule
-
-|| Days | Time
--- | -- | --
-Class | Sun - Thurs | 9am - 5pm 
-Office Hours | Tuesday | 5pm - 7pm
-
-| | Breaks 
--- | -- 
-Lunch | 12pm - 1pm 
-Prayer | 3pm - 3:30pm 
-
-## Instructional Team
-- **Usman Bashir** (Lead Instructor)
-
-
-- **Reem AlHarbi** (Instructional Associate)
-
-
-- **Hazim AlBlowi** (Instructional Associate)
-
-
-- **Mansour AlMohsen** (Instructional Associate)
+Hi folks, Welcome to SEI Relativity. This wiki contains information, Homeworks, Assignments, Projects and Materials specific to your course.
 
 
 ## Curriculum Overview
