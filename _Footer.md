@@ -3,9 +3,3 @@
      width="70" />
 </p>
 
-#Mohammed Almarri
-
-#your favorite martian: Aisha Dabbagh https://github.com/aishadabbagh
-* Moayad Alnuwaysir: https://github.com/Moayad93
-
-#Osama Alruthaya
