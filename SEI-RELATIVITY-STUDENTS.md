@@ -1,6 +1,7 @@
 # SEI STUDENTS
 
 Hisham Aljahbli https://github.com/hamjahb
+Lamees AlFallaj https://github.com/Lameesaf
 Muhannad Alanazi https://github.com/MuhannadCy
 Lama Alyousef https://github.com/Lamafahad
-## Muneera Bin Hotan https://github.com/Muneerabinhotan
+Muneera Bin Hotan https://github.com/Muneerabinhotan
