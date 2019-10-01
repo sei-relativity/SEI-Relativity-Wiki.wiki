@@ -14,7 +14,7 @@ Muneera Bin Hotan https://github.com/Muneerabinhotan
 
 Sager Alarifi https://github.com/sager1993
 
-Obaid Alqahtani : github.com/obal3588
+Obaid Alqahtani : https://github.com/obal3588
 
 Saud Alshamsi https://github.com/i23ud
 
