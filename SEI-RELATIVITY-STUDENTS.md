@@ -15,7 +15,6 @@ https://github.com/shabams/
 # Abdulwahhab al ballaa
 #your favorite martian: Aisha Dabbagh https://github.com/aishadabbagh
 Osama Alruthaya https://github.com/oalru
-Mohammed Alofaysan https://github.com/Mohammed9909
-
+Mohammed Almarri https://github.com/almarrim
 ### Abdulrhman Aljammaz https://github.com/Abdulrhman-J
 Joseph Rulo     https://github.com/jojo7376
