@@ -4,5 +4,3 @@
 
 </p>
 
-Sumayah Ali
-https://github.com/sumayahtechcampus
