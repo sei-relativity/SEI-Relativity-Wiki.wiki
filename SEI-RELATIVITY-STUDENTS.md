@@ -13,3 +13,4 @@ Saud Alshamsi https://github.com/i23ud
 https://github.com/shabams/
 # Abdulwahhab al ballaa
 #your favorite martian: Aisha Dabbagh https://github.com/aishadabbagh
+Osama Alruthaya https://github.com/oalru
