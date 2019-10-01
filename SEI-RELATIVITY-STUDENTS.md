@@ -17,7 +17,7 @@ Saud Alshamsi https://github.com/i23ud
 ## Abdulrahman AlShabibi
 https://github.com/shabams/
 # Abdulwahhab al ballaa
-##your favorite martian: Aisha Dabbagh https://github.com/aishadabbagh
+# ##your favorite martian: Aisha Dabbagh https://github.com/aishadabbagh
 Osama Alruthaya https://github.com/oalru
 
 ### Abdulrhman Aljammaz https://github.com/Abdulrhman-J
