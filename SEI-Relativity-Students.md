@@ -38,5 +38,6 @@ nouf Al-Matroudi https://github.com/nouf1
 
 Sarah alghofaili https://github.com/saera1988
 
+Abdullah Altamimi https://github.com/Abdullahjr
 
 Sumayah Ali https://github.com/sumayahtechcampus
