@@ -10,7 +10,7 @@ Lama Alyousef https://github.com/Lamafahad
 Muneera Bin Hotan https://github.com/Muneerabinhotan
 ## Sager Alarifi
 https://github.com/sager1993
-
+ <p> Obaid Alqahtani : github.com/obal3588</p>
 Saud Alshamsi https://github.com/i23ud
 ## Abdulrahman AlShabibi
 https://github.com/shabams/
@@ -20,4 +20,5 @@ Osama Alruthaya https://github.com/oalru
 
 ### Abdulrhman Aljammaz https://github.com/Abdulrhman-J
 Joseph Rulo     https://github.com/jojo7376
-Abdullah Altamimi https://github.com/Abdullahjr
+Khaled Basha
+https://github.com/kbasha1
