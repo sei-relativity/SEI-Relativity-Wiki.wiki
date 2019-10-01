@@ -20,6 +20,8 @@ Saud Alshamsi https://github.com/i23ud
 
 Abdulrahman AlShabibi https://github.com/shabams
 
+Abdullah Altamimi https://github.com/Abdullahjr
+
 Abdulwahhab al ballaa https://github.com/wahhab1404
 
 Aisha Dabbagh https://github.com/aishadabbagh
@@ -37,7 +39,5 @@ Raje Alharthi https://github.com/rajika111
 nouf Al-Matroudi https://github.com/nouf1
 
 Sarah alghofaili https://github.com/saera1988
-
-Abdullah Altamimi https://github.com/Abdullahjr
 
 Sumayah Ali https://github.com/sumayahtechcampus
