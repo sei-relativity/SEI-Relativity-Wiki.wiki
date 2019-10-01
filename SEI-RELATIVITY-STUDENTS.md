@@ -1,10 +1,10 @@
 # SEI STUDENTS
 
-### Hisham Aljahbli https://github.com/hamjahb
+## Hisham Aljahbli https://github.com/hamjahb
 Lamees AlFallaj https://github.com/Lameesaf
 Muhannad Alanazi 
 https://github.com/MuhannadCy/
-
+Mohammed Almarri https://github.com/almarrim
 Lama Alyousef https://github.com/Lamafahad
 Muneera Bin Hotan https://github.com/Muneerabinhotan
 Sager Alarifi https://github.com/sager1993
@@ -16,4 +16,3 @@ https://github.com/shabams/
 Osama Alruthaya https://github.com/oalru
 
 ### Abdulrhman Aljammaz https://github.com/Abdulrhman-J
-Raje Alharthi https://github.com/rajika111
