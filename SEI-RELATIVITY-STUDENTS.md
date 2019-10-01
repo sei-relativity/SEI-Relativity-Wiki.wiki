@@ -1,5 +1,4 @@
 # SEI STUDENTS
 
 Hisham Aljahbli https://github.com/hamjahb
-
-Lamees AlFallaj https://github.com/Lameesaf
+Muhannad Alanazi https://github.com/MuhannadCy
