@@ -1,6 +1,6 @@
 # SEI STUDENTS
 
-### Hisham Aljahbli https://github.com/hamjahb
+## Hisham Aljahbli https://github.com/hamjahb
 Lamees AlFallaj https://github.com/Lameesaf
 Muhannad Alanazi 
 https://github.com/MuhannadCy/
@@ -15,4 +15,5 @@ https://github.com/shabams/
 #your favorite martian: Aisha Dabbagh https://github.com/aishadabbagh
 Osama Alruthaya https://github.com/oalru
 
-### Abdulrhman Aljammaz https://github.com/Abdulrhman-J
+### Abdulrhman Aljammaz 
+https://github.com/Abdulrhman-J
