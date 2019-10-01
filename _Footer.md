@@ -4,6 +4,8 @@
 </p>
 
 #Mohammed Almarri
-Abdulrahman Alfouzan https://github.com/aba20/
+
 #your favorite martian: Aisha Dabbagh https://github.com/aishadabbagh
 * Moayad Alnuwaysir: https://github.com/Moayad93
+
+#Osama Alruthaya
