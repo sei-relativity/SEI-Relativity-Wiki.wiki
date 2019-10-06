@@ -14,4 +14,4 @@ SEI RELATIVITY
 # Week 2
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
-2|1| [Scrabble](https://github.com/sei-relativity/warmup-w02d01-scrabble)|[JS Objects [Part 2]](https://github.com/sei-relativity/lesson-w01d05-js-objects)|[HTML & CSS](https://github.com/sei-relativity/lesson-w02d01-html-css)|
+2|1| [Scrabble](https://github.com/sei-relativity/warmup-w02d01-scrabble)|[JS Objects [Part 2]](https://github.com/sei-relativity/lesson-w01d05-js-objects)|[HTML & CSS](https://github.com/sei-relativity/lesson-w02d01-html-css)|[CSS Positioning](https://github.com/sei-relativity/lesson-w02d01-css-position)|[Portfolio Website](https://github.com/sei-relativity/hw-w02d01-website)
