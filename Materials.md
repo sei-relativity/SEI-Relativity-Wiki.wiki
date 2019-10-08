@@ -15,3 +15,5 @@ SEI RELATIVITY
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 2|1| [Scrabble](https://github.com/sei-relativity/warmup-w02d01-scrabble)|[JS Objects [Part 2]](https://github.com/sei-relativity/lesson-w01d05-js-objects)|[HTML & CSS](https://github.com/sei-relativity/lesson-w02d01-html-css)|[CSS Positioning](https://github.com/sei-relativity/lesson-w02d01-css-position)|[Portfolio Website](https://github.com/sei-relativity/hw-w02d01-website)
+2|2| [Mockup (HTML/CSS)](https://github.com/sei-relativity/warmup-w02d02-HTML-and-CSS)|[Flexbox](https://github.com/sei-relativity/lesson-w02d02-flexbox)|||[HTML/CSS Homework](https://github.com/sei-relativity/hw-w02d02-html-css)
+2|3|[JS Kahoot](https://create.kahoot.it/details/285c3dd8-f430-4c12-b79f-9555f043b95d)|[DOM](https://github.com/sei-relativity/lesson-w02d03-dom)
