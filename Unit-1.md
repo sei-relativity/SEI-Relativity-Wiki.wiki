@@ -32,3 +32,4 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 * [Advanced Positioning](https://internetingishard.com/html-and-css/advanced-positioning/)
 * [Learn CSS Layout](http://learnlayout.com/toc.html)
 * [Code Analogies](https://www.codeanalogies.com/#css)
+* [A complete guide to FlexBox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
