@@ -15,4 +15,20 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 
 # Javascript:
 * [DevDocs](https://devdocs.io/javascript/)
-* 
+* [JavaScript Info](https://javascript.info/)
+* [Code Analogies](https://www.codeanalogies.com/#javascript)
+* [Developer Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* [`this` in Javascript](https://john-dugan.com/this-in-javascript/)
+* [Understand `this` with clarity](http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it/)
+
+# HTML:
+* [DevDocs](https://devdocs.io/html/)
+
+# CSS:
+* [DevDocs](https://devdocs.io/css/)
+* [Code Anologies](https://www.codeanalogies.com/#css)
+* [CSS Reference IO](https://cssreference.io/)
+* [Positioning in CSS](https://cssreference.io/positioning/)
+* [Advanced Positioning](https://internetingishard.com/html-and-css/advanced-positioning/)
+* [Learn CSS Layout](http://learnlayout.com/toc.html)
+* [Code Analogies](https://www.codeanalogies.com/#css)
