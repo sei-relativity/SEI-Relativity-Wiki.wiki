@@ -19,7 +19,7 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 
 
 # Javascript:
-* [DevDocs](https://devdocs.io/javascript/)
+* [DevDocs JS](https://devdocs.io/javascript/)
 * [JavaScript Info](https://javascript.info/)
 * [Code Analogies](https://www.codeanalogies.com/#javascript)
 * [Developer Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -28,11 +28,11 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 
 
 # HTML:
-* [DevDocs](https://devdocs.io/html/)
+* [DevDocs HTML](https://devdocs.io/html/)
 
 
 # CSS:
-* [DevDocs](https://devdocs.io/css/)
+* [DevDocs CSS](https://devdocs.io/css/)
 * [Code Anologies](https://www.codeanalogies.com/#css)
 * [CSS Reference IO](https://cssreference.io/)
 * [Positioning in CSS](https://cssreference.io/positioning/)
