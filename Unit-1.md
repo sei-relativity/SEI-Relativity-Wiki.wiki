@@ -12,6 +12,11 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
     * **Switch to a branch**: `git checkout <branch name to switch to>` Will switch to the branch specified.
 6. **Push**: `git push origin <branch name you want to push>` Will upload the changes you've **commited** to your origin (github repository).
 
+--- 
+
+# GIT:
+* [The basics of git explained by designing a new car](https://pixelpioneers.co/blog/2017/git-basics-explained-by-designing-a-new-car)
+
 
 # Javascript:
 * [DevDocs](https://devdocs.io/javascript/)
@@ -21,8 +26,10 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 * [`this` in Javascript](https://john-dugan.com/this-in-javascript/)
 * [Understand `this` with clarity](http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it/)
 
+
 # HTML:
 * [DevDocs](https://devdocs.io/html/)
+
 
 # CSS:
 * [DevDocs](https://devdocs.io/css/)
@@ -33,3 +40,8 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 * [Learn CSS Layout](http://learnlayout.com/toc.html)
 * [Code Analogies](https://www.codeanalogies.com/#css)
 * [A complete guide to FlexBox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+
+# DOM:
+* [Walking the DOM](https://javascript.info/dom-navigation)
+
