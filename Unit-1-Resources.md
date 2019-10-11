@@ -46,5 +46,6 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 * [Walking the DOM](https://javascript.info/dom-navigation)
 
 # Other Resources:
-* [UX Project Checklist] (https://uxchecklist.github.io)
+* [UX Project Checklist](https://uxchecklist.github.io/)
+
 
