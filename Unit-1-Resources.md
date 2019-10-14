@@ -40,6 +40,7 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 * [Learn CSS Layout](http://learnlayout.com/toc.html)
 * [Code Analogies](https://www.codeanalogies.com/#css)
 * [A complete guide to FlexBox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* What does `header nav > ul > li:nth-child(1) h1` mean? [CSS Selectors Guide](https://www.w3schools.com/cssref/css_selectors.asp)
 
 
 # DOM:
