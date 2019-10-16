@@ -56,7 +56,6 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 * [README Template](https://gist.github.com/PurpleBooth/109311bb0361f32d87a2)
 * [How to write a good README](https://bulldogjob.com/news/449-how-to-write-a-good-readme-for-your-github-project)
 * [README Example](https://github.com/iharsh234/WebApp)
-* [README Template Download](https://github.com/ritaly/README-cheatsheet)
 
 # Other Resources:
 * [UX Project Checklist](https://uxchecklist.github.io/)
