@@ -48,7 +48,15 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 * [Walking the DOM](https://javascript.info/dom-navigation)
 
 # Markdown:
-
+* [Assemble.io](http://assemble.io/docs/Cheatsheet-Markdown.html)
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Markdown Cheatsheet 2](http://mdcheatsheet.com/)
+* [Markdown Cheatsheet PDF](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+* [Markdown Basic syntax](https://www.markdownguide.org/basic-syntax/)
+* [README Template](https://gist.github.com/PurpleBooth/109311bb0361f32d87a2)
+* [How to write a good README](https://bulldogjob.com/news/449-how-to-write-a-good-readme-for-your-github-project)
+* [README Example](https://github.com/iharsh234/WebApp)
+* [README Template Download](https://github.com/ritaly/README-cheatsheet)
 
 # Other Resources:
 * [UX Project Checklist](https://uxchecklist.github.io/)
