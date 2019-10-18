@@ -12,7 +12,7 @@ Aisha Dabbagh|[Tic Tac Toe](https://github.com/aishadabbagh/Tic-tac-toe)
 Dalia Abdullah|[Tic Tac Toe](https://github.com/dalia-a/project1.git)
 Fahad AlDawish|[Tic Tac Toe](https://github.com/fahadaldawish/project1)
 Hisham Aljahbli|[Tic Tac Toe](https://github.com/hamjahb/tic-tacc-toe)
-Joseph Rulo|--
+Joseph Rulo|[Tic Tac Toe](https://github.com/jojo7376/Tic-Tac-Toe-)
 Lama AlYousef|[Tic Tac Toe](https://github.com/Lamafahad/project)
 Lamees AlFallaj|[Tic Tac Toe](https://github.com/Lameesaf/TicTacToe-Project)
 Mesfer Nasser|[Tic Tac Toe](https://github.com/MNQ249/tictacproject)
