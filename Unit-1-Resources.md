@@ -26,6 +26,8 @@ Hey, guys! Here's a list of useful tips and resources for unit 1
 * [`this` in Javascript](https://john-dugan.com/this-in-javascript/)
 * [Understand `this` with clarity](http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it/)
 
+# jQuery:
+* [jQuery Cheatsheet](https://htmlcheatsheet.com/jquery/)
 
 # HTML:
 * [DevDocs HTML](https://devdocs.io/html/)
