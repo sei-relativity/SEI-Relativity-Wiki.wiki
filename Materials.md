@@ -23,4 +23,4 @@ SEI RELATIVITY
 # Week 4
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
-4|1|[Sieve](https://github.com/sei-relativity/warmup-w04d01-sieve)|[Modern JS](https://github.com/sei-relativity/lesson-w04d01-modern-js)|||MyGA CS
+4|1|[Sieve](https://github.com/sei-relativity/warmup-w04d01-sieve)|[Modern JS](https://github.com/sei-relativity/lesson-w04d01-modern-js)|||CS
