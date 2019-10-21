@@ -19,3 +19,8 @@ SEI RELATIVITY
 2|3|[JS Kahoot](https://create.kahoot.it/details/285c3dd8-f430-4c12-b79f-9555f043b95d)|[DOM [Part 1]](https://github.com/sei-relativity/lesson-w02d03-dom)|||[DOM Homework](https://github.com/sei-relativity/hw-w02d03-dom)
 2|4|[MBTA Explained](https://github.com/sei-relativity/warmup-w02d04-MBTA)|[DOM [Part 2]](https://github.com/sei-relativity/lesson-w02d03-dom)|[JQuery](https://github.com/sei-relativity/lesson-w02d04-jquery)||[DOM Homework Continued](https://github.com/sei-relativity/hw-w02d03-dom)
 2|5|[Game of Zones](https://github.com/sei-relativity/warmup-w02d05-game-of-zones)|[JS Advanced](https://github.com/sei-relativity/lesson-w01d05-js-advance)|[Responsive Design](https://github.com/sei-relativity/lesson-w02d05-responsive-design)|[Wireframes](https://github.com/sei-relativity/lesson-w02d05-wireframes-user-stories)|[Responsive Homework](https://github.com/sei-relativity/hw-w02d05-responsive-design)
+
+# Week 4
+| Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
+|------| ---- | ------ | ------ | -------| -----|---------|
+4|1|[Sieve](https://github.com/sei-relativity/warmup-w04d01-sieve)|[Modern JS](https://github.com/sei-relativity/lesson-w04d01-modern-js)|||MyGA CS
