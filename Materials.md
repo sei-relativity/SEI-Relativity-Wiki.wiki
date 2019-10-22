@@ -25,3 +25,4 @@ SEI RELATIVITY
 |------| ---- | ------ | ------ | -------| -----|---------|
 4|1|[Sieve](https://github.com/sei-relativity/warmup-w04d01-sieve)|[Modern JS](https://github.com/sei-relativity/lesson-w04d01-modern-js)|||CS
 4|2|[Big-O](https://github.com/sei-relativity/warmup-w04d02-Big-O)|[Object Oriented JS](https://github.com/sei-relativity/lesson-w04d02-oojs)
+4|3|[Classes](https://github.com/sei-relativity/warmup-w04d03-classes)
