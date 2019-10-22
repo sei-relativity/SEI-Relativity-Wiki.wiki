@@ -6,3 +6,4 @@
 
 # Resources
 #### [Unit 1](https://github.com/sei-relativity/SEI-Relativity-Wiki/wiki/Unit-1-Resources)
+#### [Unit 2](https://github.com/sei-relativity/SEI-Relativity-Wiki/wiki/Unit-2-Resources)
