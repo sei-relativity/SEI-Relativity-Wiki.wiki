@@ -32,4 +32,8 @@ SEI RELATIVITY
 # Week 5 - Unit 2
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
-5|1|[Frameworks Research](https://github.com/sei-relativity/warmup-w05d01-research)|[React Intro](https://github.com/sei-relativity/lesson-w05d01-react-intro)|[React Film Lab](https://github.com/sei-relativity/react-film-lab)
+5|1|[Frameworks Research](https://github.com/sei-relativity/warmup-w05d01-research)|[React Intro](https://github.com/sei-relativity/lesson-w05d01-react-intro)|[React Blog](https://github.com/sei-relativity/blog)|[React Film Lab](https://github.com/sei-relativity/react-film-lab)|[Lord of The Rings HW](https://github.com/sei-relativity/lesson-w05d01-react-intro/blob/master/11-lotr-codealong.md)
+5|2|[.apply() .call() .bind() Warmup](https://github.com/sei-relativity/warmup-w05-d02)|[React State](https://github.com/sei-relativity/lesson-w05d02-react-state)|||[React Film Lab Part 1](https://github.com/sei-relativity/react-film-lab)
+5|3|[Harry Potter React](https://github.com/sei-relativity/warmup-w05d03-react)|[React Functional](https://github.com/sei-relativity/lesson-w05d03-react-functional)|[Fruit App](https://github.com/sei-relativity/fruit-app)||[React Film Lab Part 2](https://github.com/sei-relativity/react-film-lab)
+5|4|[Questions Cards](https://github.com/sei-relativity/warmup-w05d04)|[Axios React](https://github.com/sei-relativity/lesson-w05d04-axios-react)|||[React Film Lab Part 3](https://github.com/sei-relativity/react-film-lab)
+5|5|Kahoot!|[React Router](https://github.com/sei-relativity/lesson-w05d05-react-router-lesson)|[Bootstrap](https://github.com/sei-relativity/lesson-w05d05-Bootstrap)|[Project 2 Prompt](https://github.com/sei-relativity/project-2-prompt)|[React Film Lab Part 4](https://github.com/sei-relativity/react-film-lab)
