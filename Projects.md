@@ -1,6 +1,6 @@
 ## Projects 
 
-Name | Project 1 (Github)
+Name | Project 1
 -- | --
 Prompt|[Project 1](https://github.com/sei-relativity/project-1-prompt)
 Abdullah AlTamimi|[Tic Tac Toe](https://github.com/Abdullahjr/Project)
