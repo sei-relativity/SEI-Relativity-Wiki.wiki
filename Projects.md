@@ -1,7 +1,7 @@
 ## Projects 
 
-Name | Project 1
--- | --
+Name | Project 1 | Project 2
+-- | -- | --
 Prompt|[Project 1](https://github.com/sei-relativity/project-1-prompt)
 Abdullah AlTamimi|[Tic Tac Toe](https://github.com/Abdullahjr/Project)
 Abdulrahman AlFouzan|[Tic Tac Toe](https://github.com/aba20/Tic-Tac-Toe-Project)
