@@ -2,7 +2,10 @@
 SEI RELATIVITY
 </h1>
 
-# Week 1 - Unit 1
+<br>
+<h1 align="center">Unit 1</h1>
+
+# Week 1
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 1|1| NA | [Installfest](https://github.com/sei-relativity/installfest)|[CLI](https://github.com/sei-relativity/lesson-w01d01-cli)||[CLI Homework](https://github.com/sei-relativity/hw-w01d01-cli)
@@ -11,7 +14,7 @@ SEI RELATIVITY
 1|4|[Leap Year](https://github.com/sei-relativity/warmup-w01-d04-leapyear)|[JS Arrays](https://github.com/sei-relativity/lesson-w01d04-js-arrays)|[JS Loops](https://github.com/sei-eternity/lesson-w01-d04-js-loops)||[JS Arrays Homework](https://github.com/sei-relativity/hw-w01d04-js-arrays)
 1|5| [Count/Sum](https://github.com/sei-relativity/warmup-w01d05-arrays) | [JS Objects [Part 1]](https://github.com/sei-relativity/lesson-w01d05-js-objects) ||| [MBTA Homework](https://github.com/sei-relativity/hw-w01d05-js-mbta) 
 
-# Week 2 - Unit 1
+# Week 2
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 2|1| [Scrabble](https://github.com/sei-relativity/warmup-w02d01-scrabble)|[JS Objects [Part 2]](https://github.com/sei-relativity/lesson-w01d05-js-objects)|[HTML & CSS](https://github.com/sei-relativity/lesson-w02d01-html-css)|[CSS Positioning](https://github.com/sei-relativity/lesson-w02d01-css-position)|[Portfolio Website](https://github.com/sei-relativity/hw-w02d01-website)
@@ -20,7 +23,10 @@ SEI RELATIVITY
 2|4|[MBTA Explained](https://github.com/sei-relativity/warmup-w02d04-MBTA)|[DOM [Part 2]](https://github.com/sei-relativity/lesson-w02d03-dom)|[JQuery](https://github.com/sei-relativity/lesson-w02d04-jquery)||[DOM Homework Continued](https://github.com/sei-relativity/hw-w02d03-dom)
 2|5|[Game of Zones](https://github.com/sei-relativity/warmup-w02d05-game-of-zones)|[JS Advanced](https://github.com/sei-relativity/lesson-w01d05-js-advance)|[Responsive Design](https://github.com/sei-relativity/lesson-w02d05-responsive-design)|[Wireframes](https://github.com/sei-relativity/lesson-w02d05-wireframes-user-stories)|[Responsive Homework](https://github.com/sei-relativity/hw-w02d05-responsive-design)
 
-# Week 4 - Unit 2
+<br>
+<h1 align="center">Unit 2</h1>
+
+# Week 4
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 4|1|[Sieve](https://github.com/sei-relativity/warmup-w04d01-sieve)|[Modern JS](https://github.com/sei-relativity/lesson-w04d01-modern-js)|||CS Homework
@@ -29,7 +35,7 @@ SEI RELATIVITY
 4|4|[Recursion](https://github.com/sei-relativity/warmup-w04d04-recursion/blob/master/recursion.js)|[Axios Code-Along](https://github.com/sei-relativity/lesson-w04d04-axios-code-along)|[Axios Code Along - Momentum](https://github.com/sei-relativity/lesson-w04d04-axios-code-along)
 4|5|[Axios & API](https://github.com/sei-relativity/warmup-w04d05-axios-and-api)|[Axios Lab](https://github.com/sei-relativity/lab-w04d05-axios-lab)
 
-# Week 5 - Unit 2
+# Week 5
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 5|1|[Frameworks Research](https://github.com/sei-relativity/warmup-w05d01-research)|[React Intro](https://github.com/sei-relativity/lesson-w05d01-react-intro)|[React Blog](https://github.com/sei-relativity/blog)|[React Film Lab](https://github.com/sei-relativity/react-film-lab)|[Lord of The Rings HW](https://github.com/sei-relativity/lesson-w05d01-react-intro/blob/master/11-lotr-codealong.md)
@@ -38,7 +44,11 @@ SEI RELATIVITY
 5|4|[Questions Cards](https://github.com/sei-relativity/warmup-w05d04)|[Axios React](https://github.com/sei-relativity/lesson-w05d04-axios-react)|||[React Film Lab Part 3](https://github.com/sei-relativity/react-film-lab)
 5|5|Kahoot!|[React Router](https://github.com/sei-relativity/lesson-w05d05-react-router-lesson)|[Bootstrap](https://github.com/sei-relativity/lesson-w05d05-Bootstrap)|[Project 2 Prompt](https://github.com/sei-relativity/project-2-prompt)|[React Film Lab Part 4](https://github.com/sei-relativity/react-film-lab)
 
-# Week 7 - Unit 3
+<br>
+<h1 align="center">Unit 3</h1>
+
+
+# Week 7
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 7|1|[Group Git](https://github.com/sei-relativity/lesson-w07d01-group-git)|[Ruby Intro](https://github.com/sei-relativity/lesson-w07d01-ruby)
@@ -47,7 +57,7 @@ SEI RELATIVITY
 7|4|[Fallout Hacking Game](https://github.com/sei-relativity/warmup-w07-d04-ruby-hack)|[SQL & Postgresql](https://github.com/sei-relativity/lesson-w07d04-sql)|||[Advanced Queries](https://github.com/sei-relativity/lesson-w07d04-sql/blob/master/exercises/sql-library-lab/advanced_queries.sql)
 7|5|[Shops Class](https://github.com/sei-relativity/warmup-w07d05-classes)|[Design Patterns Intro](https://github.com/sei-relativity/lesson-w07d05-intro-design-patterns)|[Domain modeling & ERDs](https://github.com/sei-relativity/lesson-w07d05-Entity-Relationship-Diagram)||[Ruby OOP](https://github.com/sei-relativity/hw-w07d05-ruby-oop)
 
-# Week 8 - Unit 3
+# Week 8
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 8|1|[ER Diagram](https://github.com/sei-relativity/warmup-w08d01-ER-diagram)|[Rails intro](https://github.com/sei-relativity/lesson-w08d01-rails-intro)
