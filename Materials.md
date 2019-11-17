@@ -37,3 +37,17 @@ SEI RELATIVITY
 5|3|[Harry Potter React](https://github.com/sei-relativity/warmup-w05d03-react)|[React Functional](https://github.com/sei-relativity/lesson-w05d03-react-functional)|[Fruit App](https://github.com/sei-relativity/fruit-app)||[React Film Lab Part 2](https://github.com/sei-relativity/react-film-lab)
 5|4|[Questions Cards](https://github.com/sei-relativity/warmup-w05d04)|[Axios React](https://github.com/sei-relativity/lesson-w05d04-axios-react)|||[React Film Lab Part 3](https://github.com/sei-relativity/react-film-lab)
 5|5|Kahoot!|[React Router](https://github.com/sei-relativity/lesson-w05d05-react-router-lesson)|[Bootstrap](https://github.com/sei-relativity/lesson-w05d05-Bootstrap)|[Project 2 Prompt](https://github.com/sei-relativity/project-2-prompt)|[React Film Lab Part 4](https://github.com/sei-relativity/react-film-lab)
+
+# Week 7 - Unit 3
+| Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
+|------| ---- | ------ | ------ | -------| -----|---------|
+7|1|[Group Git](https://github.com/sei-relativity/lesson-w07d01-group-git)|[Ruby Intro](https://github.com/sei-relativity/lesson-w07d01-ruby)
+7|2||[Ruby Methods](https://github.com/sei-relativity/lesson-w07d02-ruby-methods)|[Ruby Loops](https://github.com/sei-relativity/lesson-w07d02-ruby-loops)||[Ruby Array and Hash](https://github.com/sei-relativity/hw-w07d02-ruby-arrays-hashes)
+7|3|[Ruby Methods](https://github.com/sei-relativity/warmup-w07d03-Ruby-Methods)|[Ruby OOP](https://github.com/sei-relativity/lesson-w07d03-ruby-oop)|||[Ruby Arrays](https://github.com/sei-relativity/hw-w07d03-ruby-arrays)
+7|4|[Fallout Hacking Game](https://github.com/sei-relativity/warmup-w07-d04-ruby-hack)|[SQL & Postgresql](https://github.com/sei-relativity/lesson-w07d04-sql)|||[Advanced Queries](https://github.com/sei-relativity/lesson-w07d04-sql/blob/master/exercises/sql-library-lab/advanced_queries.sql)
+7|5|[Shops Class](https://github.com/sei-relativity/warmup-w07d05-classes)|[Design Patterns Intro](https://github.com/sei-relativity/lesson-w07d05-intro-design-patterns)|[Domain modeling & ERDs](https://github.com/sei-relativity/lesson-w07d05-Entity-Relationship-Diagram)||[Ruby OOP](https://github.com/sei-relativity/hw-w07d05-ruby-oop)
+
+# Week 8 - Unit 3
+| Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
+|------| ---- | ------ | ------ | -------| -----|---------|
+8|1|[ER Diagram](https://github.com/sei-relativity/warmup-w08d01-ER-diagram)|[Rails intro](https://github.com/sei-relativity/lesson-w08d01-rails-intro)
