@@ -12,6 +12,7 @@
     - `git commit -m "first commit - created and migrated database"`
 
 <br>
+
 ## Create our `Artist` Model
 
 Let's kick the tires with Rails, Postgresql and Active Record. We'll start building the data layer of our Muse app by creating an `Artist` model.
