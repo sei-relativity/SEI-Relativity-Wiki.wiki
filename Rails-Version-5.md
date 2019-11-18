@@ -20,7 +20,8 @@ Continue with Uninstall?" type "y" for all future messages.**
 <br>
 
 ## Install Version 5 :sparkles: 
-- Now go ahead an install rails version 5.2.3: `gem install rails --version=5.2.3`
+- Now go ahead an install rails version 5.2.3: 
+<br>`gem install rails --version=5.2.3`
 
 <br>
 
@@ -30,6 +31,7 @@ Continue with Uninstall?" type "y" for all future messages.**
 <br> message: Rails 5.2.3
 <br><br>
 **psst: if it doesn't show try restarting the terminal.**
+
 <br>
 
 ## DROP DATABASE :smiling_imp: 
