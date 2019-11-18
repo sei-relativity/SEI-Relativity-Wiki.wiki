@@ -1,5 +1,7 @@
 Hey, guys! Here's a list of useful tips and resources for unit 3
 
+<br>
+
 **Note**: To make a rails project use `rails new project_name --skip-turbolinks --skip-webpack-install -d`
 
 <br>
