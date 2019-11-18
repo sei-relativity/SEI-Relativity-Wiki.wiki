@@ -17,6 +17,6 @@
 
 1. Make sure to `cd` into your Muse App directory.
 2. `rails g model Artist name hometown img albums:integer`
-	- This command will create a **migration file** that will let the database know about our new Model
+	- This command will create a **migration file** that will let the database know about our new Model, it will also create **model file**.
 3. Run `rails db:migrate`
 	- This command will write the **migration** file information to our `schema.rb`. It'll tell our Postgresql database to create an `artists` table with the appropriate fields.
