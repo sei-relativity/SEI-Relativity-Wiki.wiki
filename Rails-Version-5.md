@@ -28,7 +28,8 @@ Continue with Uninstall?" type "y" for all future messages.**
 
 <br> command: `rails -v`
 <br> message: Rails 5.2.3
-
+<br><br>
+**psst: if it doesn't show try restarting the terminal.**
 <br>
 
 ## DROP DATABASE :smiling_imp: 
