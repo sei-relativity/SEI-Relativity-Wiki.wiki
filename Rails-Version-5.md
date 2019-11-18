@@ -46,7 +46,7 @@ Continue with Uninstall?" type "y" for all future messages.**
   - recreate the rails file in terminal, run `rails new muse -d postgresql`
   - create the db, cd into the muse folder, run `rails db:create`,then run `rails db:migrate`
   - test the app, run `rails s`
-  - create the database, run `rails g model artist name hometown img albums:integer`
+  - create the database, run `rails g model Artist name hometown img albums:integer`
   - migrate the database, run `rails db:migrate`
 
 <br>
