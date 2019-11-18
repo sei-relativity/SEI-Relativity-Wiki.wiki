@@ -12,3 +12,14 @@
     - `git commit -m "first commit - created and migrated database"`
 
 <br>
+## Create our `Artist` Model
+
+Let's kick the tires with Rails, Postgresql and Active Record. We'll start building the data layer of our Muse app by creating an `Artist` model.
+
+1. Make sure to `cd` into your Muse App directory. Some starter code is [here](https://github.com/marcwright/muse-wdir) if you want to clone. Be sure to pull the `muse-setup` branch. That's the starting point for this lesson.
+
+
+2. `rails g model Artist name hometown img albums:integer`
+	- This command will create a **migration file** that will let the database know about our new Model
+3. Run `rails db:migrate`
+	- This command will write the **migration** file information to our `schema.rb`. It'll tell our Postgresql database to create an `artists` table with the appropriate fields.
