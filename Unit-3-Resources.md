@@ -1,13 +1,17 @@
 Hey, guys! Here's a list of useful tips and resources for unit 3
 
+# [Ruby VS Ruby on Rails](https://www.educba.com/ruby-vs-ruby-on-rails/) 
+
 # Ruby and Rails Installation Guides:
 - [Ruby Installation](https://www.ruby-lang.org/en/documentation/installation/)
 - [Install Ruby on Rails on macOS, Ubuntu, or Windows](http://railsapps.github.io/installing-rails.html)
 
 # Ruby:
 - [Ruby Beginner Cheatsheet](https://www.pragtob.info/rails-beginner-cheatsheet/#ruby-concepts)
-- 
+- [What is Ruby?](https://www.thoughtco.com/what-is-ruby-2907828)
+- [A Complete Guide to the Ruby Programming World](https://rubygarage.org/blog/cool-stuff-in-ruby-language)
 
 # Rails: 
+- [What is Ruby on Rails?](https://www.rubyguides.com/2018/10/what-is-ruby-on-rails/)
 - [Understanding the basics of Ruby on Rails](https://www.freecodecamp.org/news/understanding-the-basics-of-ruby-on-rails-http-mvc-and-routes-359b8d809c7a/)
 - [Rails Beginner Cheatsheet](https://www.pragtob.info/rails-beginner-cheatsheet/)
