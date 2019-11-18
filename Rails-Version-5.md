@@ -39,4 +39,15 @@ Continue with Uninstall?" type "y" for all future messages.**
 **Don't forget the semicolons**
 
 <br>
+
+## Removing and Reinstalling the Rails App
+- Remove the old muse file made with rails 6.0<br>
+  - in your terminal go to the folder containing the muse file, run `rm -rf muse`
+  - recreate the rails file in terminal, run `rails new muse -d postgresql`
+  - create the db, cd into the muse folder, run `rails db:create`,then run `rails db:migrate`
+  - test the app, run `rails s`
+  - create the database, run `rails g model artist name hometown img albums:integer`
+  - migrate the database, run `rails db:migrate`
+
+<br>
 <h1 align="center"> And you're done!</h1>
