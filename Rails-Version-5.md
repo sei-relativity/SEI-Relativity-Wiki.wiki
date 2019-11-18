@@ -21,4 +21,4 @@ Continue with Uninstall?" type "y" for all future messages.**
 - Now go ahead an install rails version 5.2.3: `gem install rails --version=5.2.3`
 
 <br>
-<h1 align="center"> And you're done!</h1> :sparkles: 
+<h1 align="center"> And you're done!</h1>
