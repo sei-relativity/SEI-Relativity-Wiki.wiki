@@ -1,9 +1,11 @@
-<br>
 
 ## Uninstall:
-- First run this command: `gem uninstall rails` <br>
+- First run this command: <br> `gem uninstall rails` <br>
 **You should see a success message when it's done saying: "Successfully uninstalled rails-< version-number >"**
-- Second run this command: `gem uninstall railties` <br>
+
+<br>
+
+- Second run this command: <br> `gem uninstall railties` <br>
 **You will get a message saying: "If you remove this gem, these dependencies will not be met.
 Continue with Uninstall?" type "y" for all future messages.**
 **You should see a success message when it's done saying: "Successfully uninstalled railities-< version-number >"**
@@ -18,4 +20,5 @@ Continue with Uninstall?" type "y" for all future messages.**
 ## Install Version 5
 - Now go ahead an install rails version 5.2.3: `gem install rails --version=5.2.3`
 
-# And you're done!
+<br>
+<h1 align="center"> And you're done!</h1> :sparkles: 
