@@ -1,10 +1,13 @@
 Hey, guys! Here's a list of useful tips and resources for unit 3
 
 # [Ruby VS Ruby on Rails](https://www.educba.com/ruby-vs-ruby-on-rails/) 
+
 <br>
+
 # Ruby and Rails Installation Guides:
 - [Ruby Installation](https://www.ruby-lang.org/en/documentation/installation/)
 - [Install Ruby on Rails on macOS, Ubuntu, or Windows](http://railsapps.github.io/installing-rails.html)
+- [Ruby on Rails 6 with Webpacker and Bootstrap](https://medium.com/@adrian_teh/ruby-on-rails-6-with-webpacker-and-bootstrap-step-by-step-guide-41b52ef4081f)
 
 # Ruby:
 - [Ruby Beginner Cheatsheet](https://www.pragtob.info/rails-beginner-cheatsheet/#ruby-concepts)
