@@ -61,3 +61,4 @@ SEI RELATIVITY
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 8|1|[ER Diagram](https://github.com/sei-relativity/warmup-w08d01-ER-diagram)|[Rails intro](https://github.com/sei-relativity/lesson-w08d01-rails-intro)
+8|2|[Buddy Strings](https://github.com/sei-relativity/warmup-w08d02-buddy-strings)|
