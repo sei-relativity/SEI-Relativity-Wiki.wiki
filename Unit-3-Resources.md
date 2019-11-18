@@ -20,5 +20,8 @@ Hey, guys! Here's a list of useful tips and resources for unit 3
 - [Understanding the basics of Ruby on Rails](https://www.freecodecamp.org/news/understanding-the-basics-of-ruby-on-rails-http-mvc-and-routes-359b8d809c7a/)
 - [Rails Beginner Cheatsheet](https://www.pragtob.info/rails-beginner-cheatsheet/)
 
+# Active Record:
+- [Active Record Basics](https://guides.rubyonrails.org/active_record_basics.html)
+
 # Asset Pipeline:
 - [Ruby on Rails Guides: Asset Pipeline](https://guides.rubyonrails.org/asset_pipeline.html)
