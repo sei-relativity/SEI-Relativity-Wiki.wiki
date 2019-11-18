@@ -8,6 +8,7 @@ Hey, guys! Here's a list of useful tips and resources for unit 3
 - [Ruby Installation](https://www.ruby-lang.org/en/documentation/installation/)
 - [Install Ruby on Rails 5 on macOS, Ubuntu, or Windows](http://railsapps.github.io/installing-rails.html)
 - [Ruby on Rails 6 with Webpacker and Bootstrap](https://medium.com/@adrian_teh/ruby-on-rails-6-with-webpacker-and-bootstrap-step-by-step-guide-41b52ef4081f)
+- [Ruby on Rails on Windows 10 in 2019](https://www.runrails.com/windows/ruby-on-rails-on-windows-10-in-2019/)
 
 # Ruby:
 - [Ruby Beginner Cheatsheet](https://www.pragtob.info/rails-beginner-cheatsheet/#ruby-concepts)
@@ -18,3 +19,6 @@ Hey, guys! Here's a list of useful tips and resources for unit 3
 - [What is Ruby on Rails?](https://www.rubyguides.com/2018/10/what-is-ruby-on-rails/)
 - [Understanding the basics of Ruby on Rails](https://www.freecodecamp.org/news/understanding-the-basics-of-ruby-on-rails-http-mvc-and-routes-359b8d809c7a/)
 - [Rails Beginner Cheatsheet](https://www.pragtob.info/rails-beginner-cheatsheet/)
+
+# Asset Pipeline:
+- [Ruby on Rails Guides: Asset Pipeline](https://guides.rubyonrails.org/asset_pipeline.html)
