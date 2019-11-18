@@ -10,18 +10,26 @@ Hey, guys! Here's a list of useful tips and resources for unit 3
 - [Ruby on Rails 6 with Webpacker and Bootstrap](https://medium.com/@adrian_teh/ruby-on-rails-6-with-webpacker-and-bootstrap-step-by-step-guide-41b52ef4081f)
 - [Ruby on Rails on Windows 10 in 2019](https://www.runrails.com/windows/ruby-on-rails-on-windows-10-in-2019/)
 
+<br>
+
 # Ruby:
 - [Ruby Beginner Cheatsheet](https://www.pragtob.info/rails-beginner-cheatsheet/#ruby-concepts)
 - [What is Ruby?](https://www.thoughtco.com/what-is-ruby-2907828)
 - [A Complete Guide to the Ruby Programming World](https://rubygarage.org/blog/cool-stuff-in-ruby-language)
+
+<br>
 
 # Rails: 
 - [What is Ruby on Rails?](https://www.rubyguides.com/2018/10/what-is-ruby-on-rails/)
 - [Understanding the basics of Ruby on Rails](https://www.freecodecamp.org/news/understanding-the-basics-of-ruby-on-rails-http-mvc-and-routes-359b8d809c7a/)
 - [Rails Beginner Cheatsheet](https://www.pragtob.info/rails-beginner-cheatsheet/)
 
+<br>
+
 # Active Record:
 - [Active Record Basics](https://guides.rubyonrails.org/active_record_basics.html)
+
+<br>
 
 # Asset Pipeline:
 - [Ruby on Rails Guides: Asset Pipeline](https://guides.rubyonrails.org/asset_pipeline.html)
