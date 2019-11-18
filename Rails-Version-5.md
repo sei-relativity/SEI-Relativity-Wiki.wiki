@@ -15,10 +15,19 @@ Continue with Uninstall?" type "y" for all future messages.**
 ## Check :bangbang: 
 - Make a check before installing rails to make sure it has been successfully uninstalled by typing in your terminal: <br> `rails -v` <br> and it should show you a message saying: "rails: command not found"
 
+**psst: if it doesn't show try restarting the terminal.**
+
 <br>
 
 ## Install Version 5 :sparkles: 
 - Now go ahead an install rails version 5.2.3: `gem install rails --version=5.2.3`
+
+<br>
+
+## Check again :bangbang: 
+
+<br> command: `rails -v`
+<br> message: Rails 5.2.3
 
 <br>
 
