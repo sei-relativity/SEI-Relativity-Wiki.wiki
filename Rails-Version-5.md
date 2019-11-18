@@ -20,6 +20,8 @@ Continue with Uninstall?" type "y" for all future messages.**
 ## Install Version 5 :sparkles: 
 - Now go ahead an install rails version 5.2.3: `gem install rails --version=5.2.3`
 
+<br>
+
 ## DROP DATABASE :smiling_imp: 
 - Let's get rid of the database we've created so far with rails 6 using these steps: <br>
   - in your terminal: `psql`
