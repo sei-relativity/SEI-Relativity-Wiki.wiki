@@ -1,7 +1,7 @@
 Hey, guys! Here's a list of useful tips and resources for unit 3
 
 # [Ruby VS Ruby on Rails](https://www.educba.com/ruby-vs-ruby-on-rails/) 
-
+<br>
 # Ruby and Rails Installation Guides:
 - [Ruby Installation](https://www.ruby-lang.org/en/documentation/installation/)
 - [Install Ruby on Rails on macOS, Ubuntu, or Windows](http://railsapps.github.io/installing-rails.html)
