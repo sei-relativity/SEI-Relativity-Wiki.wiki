@@ -25,3 +25,10 @@ Rails console
 Access the Active Record (Model / Database)
 <br>
 `ModelName.action` (create , all , count ...)
+
+Input a Database Record from the Rails console
+<br>
+`ModelName.create(name:"ExampleName", age:9000, alive:true)`
+or
+`object = ModelName.new(name:"ExampleName", age:9000, alive:true)`
+`object.save()`
