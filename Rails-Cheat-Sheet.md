@@ -85,7 +85,7 @@ To update an element in db
 `variable.save`
 <br>
 
-(Update using key and value)
+(Second Method using key and value)
 <br>
 `ModelName.update(key: value)`
 
