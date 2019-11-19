@@ -46,4 +46,4 @@ Delete a Database input
 
 To view all data in the db in Rails Console
 <br>
-`objectName.All`
+`objectName.all`
