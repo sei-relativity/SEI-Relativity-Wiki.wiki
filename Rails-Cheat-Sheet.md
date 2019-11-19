@@ -47,3 +47,8 @@ Delete a Database input
 To view all data in the db in Rails Console
 <br>
 `objectName.all`
+
+To search for a certain data by id
+<br>
+`objectName.find(#ID)`
+
