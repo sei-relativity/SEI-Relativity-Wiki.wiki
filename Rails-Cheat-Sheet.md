@@ -2,7 +2,7 @@ Create a new rails app with postgresql database.
 <br>
 `rails new app_name -d postgresql`
 
-create database.
+Create database.
 <br>
 `rails db:create db:migrate`
 
@@ -10,7 +10,7 @@ Start rails server.
 <br>
 `rails s`
 
-create model
+Create model
 <br>
 `rails g model Model name:string age:integer alive:boolean`
 
@@ -20,6 +20,7 @@ Alter the database.
 
 
 Rails console
+<br>
 `rails c`
 
 Access the Active Record (Model / Database)
@@ -91,3 +92,7 @@ To return the previous version before migrate
 <br>
 `rails db:rollback STEP=1`
 
+<br>
+Clear and seed the database
+<br>
+`rails db:reset`
