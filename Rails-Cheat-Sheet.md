@@ -81,11 +81,11 @@ To update an element in db
 
 (Update using key and value)
 <br>
-`modelName.update(key: value)`
+`ModelName.update(key: value)`
 
 To delete an element
 <br>
-`modelName.destroy`
+`object.destroy`
 
 To return the previous version before migrate 
 <br>
