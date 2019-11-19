@@ -97,7 +97,7 @@ Clear and seed the database
 <br>
 `rails db:reset`
 
-For connection issue with the Database, it will disconnect from the database
+For connection issue with the Database not allowing you to drop the the Database, it will disconnect from the database
 <br>
 ```
 psql
