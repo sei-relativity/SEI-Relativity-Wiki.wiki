@@ -56,4 +56,8 @@ To search for a certain data by attribute
 <br>
 `ModelName.find_by(Attribute:'value')`
 
+To search for data within conditions 
+<br>
+ `objectName.where(Attribute:`value)`
+
 
