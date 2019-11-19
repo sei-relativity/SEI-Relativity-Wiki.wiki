@@ -87,3 +87,6 @@ To delete an element
 <br>
 `modelName.destroy`
 
+To return the previous version before migrate 
+<br>
+`rails db:rollback STEP=1`
