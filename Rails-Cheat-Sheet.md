@@ -74,11 +74,15 @@ To update an element in db
 1- We need to search for the element 
 <br>
 `variable= find_by(:id)`
+<br>
 2- Update
 <br>
 `variable.Attribute = 'newValue'`
+<br>
 3- Save
+<br>
 `variable.save`
+<br>
 
 (Update using key and value)
 <br>
