@@ -55,9 +55,13 @@ To search for a certain data by id
 To search for a certain data by attribute 
 <br>
 `ModelName.find_by(Attribute:'value')`
-
-To search for data within conditions 
 <br>
- `objectName.where(Attribute:'value')`
+Find returns one data row
 
+<br>
+To search and get multiple rows
+<br>
+`ModelName.where(Attribute:'value')`
+<br>
+Where returns multiple data rows
 
