@@ -96,3 +96,13 @@ To return the previous version before migrate
 Clear and seed the database
 <br>
 `rails db:reset`
+
+For connection issue with the Database
+<br>
+```
+psql
+\c muse_development
+SELECT pid, pg_terminate_backend(pid) 
+FROM pg_stat_activity 
+WHERE datname = current_database() AND pid <> pg_backend_pid();
+```
