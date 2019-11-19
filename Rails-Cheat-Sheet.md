@@ -39,3 +39,7 @@ or
 Delete a Database input
 <br>
 `object.destroy`
+
+ِAfter adding to seeds file , in the terminal: 
+<br> 
+`rails db:seed`
