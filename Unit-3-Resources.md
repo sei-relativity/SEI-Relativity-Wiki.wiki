@@ -5,6 +5,10 @@ Hey, guys! Here's a list of useful tips and resources for unit 3
 **Note**: To make a rails project use 
 <br>
 `rails new project_name -d postgresql`
+<br>
+To start it use
+<br>
+`rails s`
 
 <br>
 
