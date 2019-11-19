@@ -71,6 +71,7 @@ Where returns multiple data rows, in an array of objects (hash)
 To update an element in db
 <br>
 (First Method using variable)
+<br>
 1- We need to search for the element 
 <br>
 `variable= find_by(:id)`
