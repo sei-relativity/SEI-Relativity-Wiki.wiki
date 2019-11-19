@@ -35,3 +35,7 @@ or
 `object = ModelName.new(name:"ExampleName", age:9000, alive:true)`
 <br>
 `object.save()`
+
+Delete a Database input
+<br>
+`object.destroy`
