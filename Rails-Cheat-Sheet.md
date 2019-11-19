@@ -93,7 +93,6 @@ To return the previous version before migrate
 `rails db:rollback STEP=1`
 
 <br>
-
 Clear and seed the database
 <br>
 `rails db:reset`
