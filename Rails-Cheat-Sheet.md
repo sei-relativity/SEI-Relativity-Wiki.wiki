@@ -58,6 +58,6 @@ To search for a certain data by attribute
 
 To search for data within conditions 
 <br>
- `objectName.where(Attribute:`value)`
+ `objectName.where(Attribute:'value')`
 
 
