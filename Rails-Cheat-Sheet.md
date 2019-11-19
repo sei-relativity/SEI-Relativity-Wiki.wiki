@@ -90,3 +90,4 @@ To delete an element
 To return the previous version before migrate 
 <br>
 `rails db:rollback STEP=1`
+
