@@ -50,7 +50,7 @@ To view all data in the db in Rails Console
 
 To search for a certain data by id
 <br>
-`ModelName.find(🆔 )`
+`ModelName.find(:id)`
 
 To search for a certain data by attribute 
 <br>
