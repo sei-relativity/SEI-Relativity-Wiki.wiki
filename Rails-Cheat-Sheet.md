@@ -24,4 +24,4 @@ Rails console
 
 Access the Active Record (Model)
 <br>
-`ModelName.something` (create , all , count ...)
+`ModelName.action` (create , all , count ...)
