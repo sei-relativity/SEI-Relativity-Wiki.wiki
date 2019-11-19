@@ -22,6 +22,6 @@ Alter the database.
 Rails console
 `rails c`
 
-Access the Active Record (Model)
+Access the Active Record (Model / Database)
 <br>
 `ModelName.action` (create , all , count ...)
