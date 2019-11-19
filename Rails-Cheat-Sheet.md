@@ -29,6 +29,8 @@ Access the Active Record (Model / Database)
 Input a Database Record from the Rails console
 <br>
 `ModelName.create(name:"ExampleName", age:9000, alive:true)`
+<br>
 or
+<br>
 `object = ModelName.new(name:"ExampleName", age:9000, alive:true)`
 `object.save()`
