@@ -52,3 +52,6 @@ To search for a certain data by id
 <br>
 `objectName.find(#ID)`
 
+To search for a certain data by attribute 
+<br>
+`objectName.find_by(Attribute:'value')`
