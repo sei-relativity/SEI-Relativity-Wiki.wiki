@@ -63,7 +63,6 @@ To search and get multiple rows
 <br>
 
 `ModelName.where(Attribute:'value')`
-
 <br>
 Where returns multiple data rows, in an array of objects (hash)
 
