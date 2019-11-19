@@ -56,12 +56,14 @@ To search for a certain data by attribute
 <br>
 `ModelName.find_by(Attribute:'value')`
 <br>
-Find returns one data row
+Find returns one data row in an object (hash)
 
 <br>
 To search and get multiple rows
 <br>
+
 `ModelName.where(Attribute:'value')`
+
 <br>
-Where returns multiple data rows
+Where returns multiple data rows, in an array of objects (hash)
 
