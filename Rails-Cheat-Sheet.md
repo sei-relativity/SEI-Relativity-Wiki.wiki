@@ -43,3 +43,7 @@ Delete a Database input
 ِAfter adding to seeds file , in the terminal: 
 <br> 
 `rails db:seed`
+
+To view all data in the db
+<br>
+`objectName.All`
