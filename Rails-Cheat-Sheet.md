@@ -44,6 +44,6 @@ Delete a Database input
 <br> 
 `rails db:seed`
 
-To view all data in the db
+To view all data in the db in Rails Console
 <br>
 `objectName.All`
