@@ -50,7 +50,7 @@ To view all data in the db in Rails Console
 
 To search for a certain data by id
 <br>
-`ModelName.find(#ID)`
+`ModelName.find(🆔 )`
 
 To search for a certain data by attribute 
 <br>
@@ -65,4 +65,25 @@ To search and get multiple rows
 `ModelName.where(Attribute:'value')`
 <br>
 Where returns multiple data rows, in an array of objects (hash)
+
+
+To update an element in db
+<br>
+(First Method using variable)
+1- We need to search for the element 
+<br>
+`variable= find_by(:id)`
+2- Update
+<br>
+`variable.Attribute = 'newValue'`
+3- Save
+`variable.save`
+
+(Update using key and value)
+<br>
+`modelName.update(key: value)`
+
+To delete an element
+<br>
+`modelName.destroy`
 
