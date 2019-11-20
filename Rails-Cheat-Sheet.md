@@ -187,5 +187,5 @@ end
 ```
 <br>
 
-`db:reset` = db:drop + db:create
+`db:reset` = db:drop + db:create <br>
 `db:setup` = db:drop + db:create + db:migrate + db:seed
