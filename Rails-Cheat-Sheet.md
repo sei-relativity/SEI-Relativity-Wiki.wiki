@@ -124,12 +124,13 @@ then
 <br>
 then edit the child model file to ensure the once the parent model is destroy, children get destroy also.
 <br>
-`has_many :child_models, dependent: :destroy`
+ `has_many :child_models, dependent: :destroy`
 <br>
 check parent to make sure it have this many to one relationship
 <br>
 `belongs_to :parent_model`
 
+<br>
 <br>
 Show routes
 <br>
