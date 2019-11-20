@@ -205,6 +205,7 @@ end
 ```
 <br>
 
+Creating the models controller
 ```
 class ModelsController < ApplicationController
   def index 
