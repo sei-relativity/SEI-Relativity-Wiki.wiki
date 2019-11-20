@@ -114,7 +114,11 @@ WHERE datname = current_database() AND pid <> pg_backend_pid();
 <br>
 Create a dependent model
 <br>
- `rails g model ChildModel parent_model:references name info`
+
+```
+rails g model ChildModel parent_model:references name info
+```
+
 <br>
 then
 <br>
