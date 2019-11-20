@@ -214,7 +214,22 @@ class ModelsController < ApplicationController
 end
 ```
 
+This is a model for the dependents controller, ChildrenController, Or Songs
+this will allow you to add a new child to the parent
 
+```
+   def new
+        @parent_model = ParentModel.find(params[:parent_model_id])
+        @child_model = ChildModel.new
+    end
+
+    def create 
+        parent_model = ParentModel.find(params[:child_model][:parent_model_id])
+        ChildModel.create(params.require(:child_model).permit(:title, :genre, :parent_model_id))
+        
+        redirect_to parent_model
+    end
+```
 Database commands (rails db:example_command)
 <br>
 
