@@ -149,6 +149,7 @@ end
 Creating a controller
 <br>
 run the command `rails g controller models`
+<br>
 
 In the controller add action methods
 <br>
