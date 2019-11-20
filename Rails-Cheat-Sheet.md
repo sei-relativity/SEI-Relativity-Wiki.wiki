@@ -152,7 +152,10 @@ end
 Creating a controller
 <br>
 run the command 
-`rails g controller models`
+
+```
+rails g controller models
+```
 
 <br>
 
