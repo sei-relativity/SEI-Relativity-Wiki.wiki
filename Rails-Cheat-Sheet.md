@@ -130,6 +130,7 @@ then edit the child model file to ensure the once the parent model is destroy, c
 <br>
 check parent to make sure it have this many to one relationship
 <br>
+
 `belongs_to :parent_model`
 
 <br>
@@ -150,7 +151,9 @@ end
 <br>
 Creating a controller
 <br>
-run the command `rails g controller models`
+run the command 
+`rails g controller models`
+
 <br>
 
 In the controller add action methods #Index (to show all)
