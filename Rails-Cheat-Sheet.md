@@ -114,11 +114,13 @@ WHERE datname = current_database() AND pid <> pg_backend_pid();
 <br>
 Create a dependent model
 <br>
-`rails g model ChildModel parent_model:references name info`
+ `rails g model ChildModel parent_model:references name info`
 <br>
 then
 <br>
-`rails db:migrate`
+
+ `rails db:migrate`
+
 <br>
 then edit the child model file to ensure the once the parent model is destroy, children get destroy also.
 <br>
