@@ -215,6 +215,7 @@ end
 ```
 
 
+Database commands (rails db:example_command)
 <br>
 
 `db:reset` = `db:drop db:create`
