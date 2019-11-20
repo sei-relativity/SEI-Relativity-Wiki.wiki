@@ -191,11 +191,13 @@ In the controller add action methods #show (to show a specific one)
 <br>
 ```
 def show
-  @artist = Artist.find(params[:id])
-  @songs = @artist.songs
+  @parent_model = ParentModel.find(params[:id])
+  @children_model = @parent_model.children_model
 end
 ```
 <br>
 
-`db:reset` = db:drop + db:create <br>
-`db:setup` = db:drop + db:create + db:migrate + db:seed
+`db:reset` = `db:drop db:create`
+<br>
+`db:setup` = `db:drop db:create db:migrate db:seed`
+<br>
