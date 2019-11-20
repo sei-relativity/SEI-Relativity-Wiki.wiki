@@ -124,7 +124,9 @@ then
 <br>
 then edit the child model file to ensure the once the parent model is destroy, children get destroy also.
 <br>
- `has_many :child_models, dependent: :destroy`
+
+```has_many :child_models, dependent: :destroy```
+
 <br>
 check parent to make sure it have this many to one relationship
 <br>
@@ -161,12 +163,15 @@ class ModelsController < ApplicationController
 end
 ```
 <br>
+
 In the view create
+
 ```
- `<% @models.each do |model| %>
+ <% @models.each do |model| %>
       <tr>
-        `<td><%= link_to model.name, model_path(model) %></td>`
+        <td><%= link_to model.name, model_path(model) %></td>
       </tr>
-<% end %>`
+<% end %>
 ```
+
 This will iterate through the model data and get the name
