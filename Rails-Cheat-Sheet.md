@@ -149,5 +149,5 @@ end
 Creating a controller
 <br>
 run the command  
-```rails g controller artists```
+`rails g controller artists`
 <br>
