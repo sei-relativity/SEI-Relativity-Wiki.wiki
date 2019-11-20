@@ -177,7 +177,7 @@ In the view create
 This will iterate through the model data and get the name
 <br>
 
-In the controller add action methods #Index (to show all)
+In the controller add action methods #show (to show a specific one)
 <br>
 ```
 def show
