@@ -186,3 +186,6 @@ def show
 end
 ```
 <br>
+
+`db:reset` = db:drop + db:create
+`db:setup` = db:drop + db:create + db:migrate + db:seed
