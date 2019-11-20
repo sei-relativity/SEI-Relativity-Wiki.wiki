@@ -153,7 +153,7 @@ Creating a controller
 run the command `rails g controller models`
 <br>
 
-In the controller add action methods
+In the controller add action methods #Index (to show all)
 <br>
 ```
 class ModelsController < ApplicationController
@@ -175,3 +175,14 @@ In the view create
 ```
 
 This will iterate through the model data and get the name
+<br>
+
+In the controller add action methods #Index (to show all)
+<br>
+```
+def show
+  @artist = Artist.find(params[:id])
+  @songs = @artist.songs
+end
+```
+<br>
