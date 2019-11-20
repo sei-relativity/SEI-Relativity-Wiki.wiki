@@ -262,3 +262,17 @@ Database commands (rails db:example_command)
 `db:setup` = `db:drop db:create db:migrate db:seed`
 
 <br>
+
+For connecting tables to be joined  go to the controller and use through
+```
+class ModelOne < ApplicationRecord
+    has_many :joined_models
+    has_many :modelTwos, through: :joined_tables
+end
+
+```
+
+migrating joined tables
+```
+rails g migration CreateJoinTableModelOnes1ModelTwos model_one model_two
+```
