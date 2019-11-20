@@ -112,7 +112,31 @@ FROM pg_stat_activity
 WHERE datname = current_database() AND pid <> pg_backend_pid();
 ```
 <br>
+Create a dependent model
+`rails g model ChildModel parent_model:references name info`
+then
+`rails db:migrate`
+then edit the child model file to ensure the once the parent model is destroy, children get destroy also.
+`has_many :child_models, dependent: :destroy`
+check parent to make sure it have this many to one relationship
+`belongs_to :parent_model`
+
+<br>
 Show routes
 <br>
 
 `rails routes`
+
+Edit the router so it access both parent and child models, and gives it RESTful access
+router file should be
+```
+Rails.application.routes.draw do
+  root 'parent#index'  
+  resources :parents, :children
+end
+```
+<br>
+Creating a controller
+<br>
+run the command `rails g controller artists`
+<br>
