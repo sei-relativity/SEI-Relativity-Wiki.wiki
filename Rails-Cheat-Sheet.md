@@ -148,7 +148,7 @@ end
 <br>
 Creating a controller
 <br>
-run the command 
+run the command  
 ```
 rails g controller artists
 ```
