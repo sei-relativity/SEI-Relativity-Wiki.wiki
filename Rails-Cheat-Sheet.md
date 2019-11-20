@@ -205,8 +205,10 @@ end
 ```
 <br>
 ```
-def index 
+class ModelsController < ApplicationController
+  def index 
       @models = Model.all  
+  end
 end
 ```
 
