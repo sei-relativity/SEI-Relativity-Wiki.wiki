@@ -113,12 +113,19 @@ WHERE datname = current_database() AND pid <> pg_backend_pid();
 ```
 <br>
 Create a dependent model
+<br>
 `rails g model ChildModel parent_model:references name info`
+<br>
 then
+<br>
 `rails db:migrate`
+<br>
 then edit the child model file to ensure the once the parent model is destroy, children get destroy also.
+<br>
 `has_many :child_models, dependent: :destroy`
+<br>
 check parent to make sure it have this many to one relationship
+<br>
 `belongs_to :parent_model`
 
 <br>
@@ -138,5 +145,6 @@ end
 <br>
 Creating a controller
 <br>
-run the command `rails g controller artists`
+run the command 
+`rails g controller artists`
 <br>
