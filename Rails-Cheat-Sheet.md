@@ -230,6 +230,28 @@ this will allow you to add a new child to the parent
         redirect_to parent_model
     end
 ```
+
+Creating a Form in the view to go to the controller
+```
+<%= form_for @child_model do |f| %>
+  <div class="input-field col s6">
+      <%= f.label :title, 'Title' %>
+      <%= f.text_field :title %>
+  </div>
+  <div class="input-field col s6">
+      <%= f.label :genre, 'Genre' %>
+      <%= f.text_field :genre %>
+  </div>
+  <%= f.submit "Submit", :class => "btn waves-effect waves-light" %>
+<% end %>
+```
+to pass information from the view from the URL to the child's controller, use hidden field
+
+```
+ <%= f.hidden_field :parent_model_id, :value => @parent_model.id %>
+```
+
+<br>
 Database commands (rails db:example_command)
 <br>
 
