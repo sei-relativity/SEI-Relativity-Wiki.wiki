@@ -1,4 +1,12 @@
+## Activation Record (ORM Framework)
+ORM stands for O: Object, R: Relational, M: Model
+- Represent Model and it's Data
+- Represents Associations between Models
+- Validate Models before they get saved to the DB
+- Active Record is the M in MVC
+- Model is also your business data logic
 Create a new rails app with postgresql database.
+<br>
 <br>
 `rails new app_name -d postgresql`
 
