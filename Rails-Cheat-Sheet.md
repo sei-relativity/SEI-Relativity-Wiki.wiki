@@ -163,10 +163,10 @@ end
 <br>
 In the view create
 ```
- <% @models.each do |model| %>
+ `<% @models.each do |model| %>
       <tr>
-        <td><%= link_to model.name, model_path(model) %></td>
+        `<td><%= link_to model.name, model_path(model) %></td>`
       </tr>
-<% end %>
+<% end %>`
 ```
 This will iterate through the model data and get the name
