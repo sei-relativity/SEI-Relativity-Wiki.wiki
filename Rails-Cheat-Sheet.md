@@ -148,5 +148,4 @@ end
 <br>
 Creating a controller
 <br>
-run the command  
-`rails g controller artists`
+run the command `rails g controller artists`
