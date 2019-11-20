@@ -204,6 +204,7 @@ def show
 end
 ```
 <br>
+
 ```
 class ModelsController < ApplicationController
   def index 
@@ -211,6 +212,7 @@ class ModelsController < ApplicationController
   end
 end
 ```
+
 
 <br>
 `db:reset` = `db:drop db:create`
