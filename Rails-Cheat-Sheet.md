@@ -153,3 +153,11 @@ run the command `rails g controller models`
 
 In the controller add action methods
 <br>
+```
+class ModelsController < ApplicationController
+  def index 
+      @models = Model.all  
+  end
+end
+```
+<br>
