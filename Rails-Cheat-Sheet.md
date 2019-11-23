@@ -1,3 +1,4 @@
+
 ## Activation Record (ORM Framework)
 ORM stands for O: Object, R: Relational, M: Model
 - Represent Model and it's Data
@@ -5,28 +6,188 @@ ORM stands for O: Object, R: Relational, M: Model
 - Validate Models before they get saved to the DB
 - Active Record is the M in MVC
 - Model is also your business data logic
-Create a new rails app with postgresql database.
-<br>
-<br>
-`rails new app_name -d postgresql`
 
-Create database.
+<hr>
+
+# Steps to Create new Rails app
+<table>
+<tr>
+<th>What it does</th>
+<th>Command</th>
+</tr>
+<tr>
+<td>Create a new rails app with postgresql database.
+</td>
+<td><code>rails new app_name -d postgresql</code></td>
+</tr>
+<tr>
+<td>Create database</td>
+<td><code>rails db:create db:migrate</code></td>
+</tr>
+<td>Start rails server</td>
+<td><code>rails s</code></td>
+</tr>
+
+</table>
+
+# Steps to Create new Rails Model
+<table>
+<tr>
+<th>What it does</th>
+<th>Command</th>
+</tr>
+<tr>
+<td>Create model and migration files</td>
+<td><code>rails g model Model name:string age:integer alive:boolean</code></td>
+</tr>
+<tr>
+<td>Alter the database and create the table</td>
+<td><code>rails db:migrate</code></td>
+</table>
+
+# Rails Database Commands
+<table>
+<tr>
+<th>What it does</th>
+<th>Command</th>
+</tr>
+<tr>
+<td>Create Database</td>
+<td><code>rails db:create</code></td>
+</tr>
+<tr>
+<td>Drop Database</td>
+<td><code>rails db:drop</code></td>
+</tr>
+<tr>
+<td>Drop then Create databse</td>
+<td><code>rails db:reset</code></td>
+</tr>
+<tr>
+<td>Alter/create/change tables in the database </td>
+<td><code>rails db:migrate</code></td>
+</tr>
+<tr>
+<td>Return to a previous migration, STEP=1 will return 1 migration back, STEP= n will return n migration back </td>
+<td><code>rails db:rollback STEP=1</code></td>
+</tr>
+<tr>
+<td>Seed data from the seed file  to the database</td>
+<td><code>rails db:seed</code></td>
+</tr>
+</table>
+
+For connection issue with the Database not allowing you to drop the the Database, these commands will disconnect all users  from the database
 <br>
-`rails db:create db:migrate`
-
-Start rails server.
-<br>
-`rails s`
-
-Create model
-<br>
-`rails g model Model name:string age:integer alive:boolean`
-
-Alter the database.
-<br>
-`rails db:migrate`
+```
+psql
+\c yourDatabaseName_development
+SELECT pid, pg_terminate_backend(pid) 
+FROM pg_stat_activity 
+WHERE datname = current_database() AND pid <> pg_backend_pid();
+```
 
 
+# Creating has_many models:
+
+### 1- create models
+```
+rails g model Artist name albums:integer
+```
+
+```
+rails g model Song artist:references name 
+```
+### 2- migrate 
+```rails db:migrate```
+
+### 3- Add the Active record relationship
+
+```
+# app/models/artist.rb
+class Artist < ApplicationRecord
+  has_many :songs, , dependent: :destroy
+end
+
+# app/models/song.rb
+class Song < ApplicationRecord
+  belongs_to :artist
+end
+```
+
+# Creating has_and_belongs_to_many models:
+
+### 1- Create models
+
+```
+rails g model recipe name
+```
+
+```
+rails g model ingredient name
+```
+### 2- Create migration file for a join table between recipe and ingredient
+``` rails g migration CreateJoinTableRecipesIngredients recipe ingredient```
+### 3- Migrate
+```rails db:migrate```
+### 4- Add the Active record relationship
+
+`models/recipe.rb`
+
+```
+class Recipe < ApplicationRecord
+  has_and_belongs_to_many :ingredients
+end
+```
+
+`models/ingredient.rb`
+
+```
+class Ingredient < ApplicationRecord
+  has_and_belongs_to_many :recipes
+end
+```
+# Creating has_many thorugh:
+### 1- Create models
+
+```
+rails g model doctor name
+```
+
+```
+rails g model patient name
+```
+
+```
+rails g scaffold appointment reason:string doctor_id:integer patient_id:integer
+```
+### 2- Migrate
+```rails db:migrate```
+### 4- Add the Active record relationships
+`models/doctor.rb`
+```
+   class Doctor < ActiveRecord::Base
+      has_many :appointments
+      has_many :patients, through: :appointments
+    end
+```
+`models/patient.rb`
+```
+    class Patient < ActiveRecord::Base
+      has_many :appointments
+      has_many :doctors, through: :appointments
+    end
+```
+`models/appointment.rb`
+```
+    class Appointment < ActiveRecord::Base
+      belongs_to :doctor
+      belongs_to :patient
+    end
+```
+<hr>
+<hr>
+<hr>
 Rails console
 <br>
 `rails c`
@@ -49,9 +210,6 @@ Delete a Database input
 <br>
 `object.destroy`
 
-ِAfter adding to seeds file , in the terminal: 
-<br> 
-`rails db:seed`
 
 To view all data in the db in Rails Console
 <br>
@@ -101,51 +259,9 @@ To delete an element
 <br>
 `object.destroy`
 
-To return the previous version before migrate 
-<br>
-`rails db:rollback STEP=1`
-<br>
 
-Clear and seed the database
-<br>
-`rails db:reset`
 
-For connection issue with the Database not allowing you to drop the the Database, it will disconnect from the database
-<br>
-```
-psql
-\c muse_development
-SELECT pid, pg_terminate_backend(pid) 
-FROM pg_stat_activity 
-WHERE datname = current_database() AND pid <> pg_backend_pid();
-```
-<br>
-Create a dependent model
-<br>
 
-```
-rails g model ChildModel parent_model:references name info
-```
-
-<br>
-then
-<br>
-
- `rails db:migrate`
-
-<br>
-then edit the child model file to ensure the once the parent model is destroy, children get destroy also.
-<br>
-
-```has_many :child_models, dependent: :destroy```
-
-<br>
-check parent to make sure it have this many to one relationship
-<br>
-
-`belongs_to :parent_model`
-
-<br>
 <br>
 Show routes
 <br>
@@ -259,9 +375,6 @@ Database commands (rails db:example_command)
 
 <br>
 
-`db:setup` = `db:drop db:create db:migrate db:seed`
-
-<br>
 
 For connecting tables to be joined  go to the controller and use through
 ```
