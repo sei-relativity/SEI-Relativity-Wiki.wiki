@@ -42,7 +42,7 @@ SEI RELATIVITY
 5|2|[.apply() .call() .bind() Warmup](https://github.com/sei-relativity/warmup-w05-d02)|[React State](https://github.com/sei-relativity/lesson-w05d02-react-state)|||[React Film Lab Part 1](https://github.com/sei-relativity/react-film-lab)
 5|3|[Harry Potter React](https://github.com/sei-relativity/warmup-w05d03-react)|[React Functional](https://github.com/sei-relativity/lesson-w05d03-react-functional)|[Fruit App](https://github.com/sei-relativity/fruit-app)||[React Film Lab Part 2](https://github.com/sei-relativity/react-film-lab)
 5|4|[Questions Cards](https://github.com/sei-relativity/warmup-w05d04)|[Axios React](https://github.com/sei-relativity/lesson-w05d04-axios-react)|||[React Film Lab Part 3](https://github.com/sei-relativity/react-film-lab)
-5|5|Kahoot!|[React Router](https://github.com/sei-relativity/lesson-w05d05-react-router-lesson)|[Bootstrap](https://github.com/sei-relativity/lesson-w05d05-Bootstrap)|[Project 2 Prompt](https://github.com/sei-relativity/project-2-prompt)|[React Film Lab Part 4](https://github.com/sei-relativity/react-film-lab)
+5|5|Kahoot!|[React Router](https://github.com/sei-relativity/lesson-w05d05-react-router-lesson)|[Bootstrap](https://github.com/sei-relativity/lesson-w05d05-Bootstrap)||[React Film Lab Part 4](https://github.com/sei-relativity/react-film-lab)
 
 <br>
 <h1 align="center">Unit 3</h1>
@@ -62,3 +62,6 @@ SEI RELATIVITY
 |------| ---- | ------ | ------ | -------| -----|---------|
 8|1|[ER Diagram](https://github.com/sei-relativity/warmup-w08d01-ER-diagram)|[Rails intro [1]](https://github.com/sei-relativity/lesson-w08d01-rails-intro)
 8|2|[Buddy Strings](https://github.com/sei-relativity/warmup-w08d02-buddy-strings)|[Rails intro [2]](https://github.com/sei-relativity/lesson-w08d01-rails-intro)|[Rails One to Many](https://github.com/sei-relativity/lesson-w08d02-rails-one-to-many)||[Book App](https://github.com/sei-relativity/hw-w07d02-rails-Author)
+8|3||[Muse App](https://github.com/sei-relativity/lesson-w08d03-muse-app)
+8|4||[Recipe App](https://github.com/sei-relativity/lesson-w08d04-recipe-app)|[Doctor App](https://github.com/sei-relativity/lesson-w08d04-doctor-app)|[Authentication Devise](https://github.com/sei-relativity/Authentication-Devise)
+8|5|Kahoot!|[Asset Pipeline](https://github.com/sei-relativity/Authentication-Devise)
