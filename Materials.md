@@ -66,7 +66,9 @@ SEI RELATIVITY
 8|4||[Recipe App](https://github.com/sei-relativity/lesson-w08d04-recipe-app)|[Doctor App](https://github.com/sei-relativity/lesson-w08d04-doctor-app)|[Authentication Devise](https://github.com/sei-relativity/Authentication-Devise)
 8|5|Kahoot!|[Asset Pipeline](https://github.com/sei-relativity/Authentication-Devise)
 
+<br>
 <h1 align="center">Unit 4</h1>
+
 # Week 10
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
