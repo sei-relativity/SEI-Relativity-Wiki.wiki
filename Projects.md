@@ -39,7 +39,12 @@ Sumayah Ali Alrowaibaah|[Tic Tac Toe](https://github.com/sumayahtechcampus/Proje
 
 Team Name | Member 1 | Member 2 | Member 3 | Member 4 | Member 5 | Project 3 Github | Project 3 Heroku |
    --     |    --    |    --    |    --    |    --    |    --    |        --        |        --        | 
-Lab Pioneers | Sager AlArifi | Sarah AlGhanami | Sarah AlGhofaili | Abdulrahman AlFouzan ||[Let's Support](https://github.com/sager1993/project_3)|[Let's Support](https://lets-support-lab.herokuapp.com/)
+Lab Pioneers | Sager AlArifi | Sarah AlGhanami | Sarah AlGhofaili | Abdulrahman AlFouzan ||[Let's Support](https://github.com/sager1993/project_3) | [Let's Support](https://lets-support-lab.herokuapp.com/)
+H.L.O.R.A | Hisham AlJahbli | Obaid AlQahtani | Lama AlYousef | Raje AlHarthi | Abdullah AlTamimi | [Agriculture](https://github.com/hamjahb/agri_project) | [Agriculture](https://agriproject.herokuapp.com/)
+Infinity | Muhannad AlAnazi | Sumayah Ali | Abdulwahhab AlBalla | Daliah Abdullah | Noura AlBukhaite | [Locide](https://github.com/wahhab1404/locide) | [Locide](https://obscure-brushlands-52153.herokuapp.com/)
+Thunder | Mohammed AlMarri | Fahad AlDwish | Mesfer AlQahtani | Nawal Bin Dawood | [Tawla](https://github.com/almarrim/tavolo) | [Tawla](https://tawla.herokuapp.com/)
+Amigos | Moayad AlNuwaysir | Munirah Bin Hotan | Abdulrahman AlJammaz | Nouf AlMatroudi | Abdulrahman AlShabibi | [Agency](https://github.com/Moayad93/agency_app) | [Agency](https://amigos-agency-app.herokuapp.com/)
+Silver Blade | Lamees AlFallaj | Saud AlShamasi | Osama AlRuthaya | Mohammed AlOfaysan | Aisha AlDabbagh | [Dine In](https://github.com/Lameesaf/Dine-in) | [Dine In](https://dine-in.herokuapp.com/)
 
 <br>
 <h1 align="center">Project 4</h1>
