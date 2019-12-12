@@ -1,8 +1,8 @@
 ## Projects 
 
-Name | Project 1 | Project 2 | Project 3 | 
- --  |    --     |    --     |     --    |
-Prompt|[Project 1](https://github.com/sei-relativity/project-1-prompt)|[Project 2](https://github.com/sei-relativity/project-2-prompt)|[Project 3](https://github.com/sei-relativity/project-3-prompt)
+Name | Project 1 | Project 2 |
+ --  |    --     |    --     |
+Prompt|[Project 1](https://github.com/sei-relativity/project-1-prompt)|[Project 2](https://github.com/sei-relativity/project-2-prompt)
 Abdullah AlTamimi|[Tic Tac Toe](https://github.com/Abdullahjr/Project)|[Books App](https://github.com/Abdullahjr/Books-app)
 Abdulrahman AlFouzan|[Tic Tac Toe](https://github.com/aba20/Tic-Tac-Toe-Project)|[Travel Guide](https://github.com/aba20/travel-guide)
 Abdulrahman AlJammaz|[Tic Tac Toe](https://github.com/Abdulrhman-J/testing)|[Estra7a App](https://github.com/Abdulrhman-J/estra7a-app)
@@ -35,7 +35,7 @@ Sumayah Ali Alrowaibaah|[Tic Tac Toe](https://github.com/sumayahtechcampus/Proje
 
 
 <br>
-<h1 align="center">Project 3</h1>
+<h1 align="center"><a href="https://github.com/sei-relativity/project-3-prompt">Project 3</h1>
 
 Team Name | Member 1 | Member 2 | Member 3 | Member 4 | Member 5 | Project 3 Github | Project 3 Heroku |
    --     |    --    |    --    |    --    |    --    |    --    |        --        |        --        | 
