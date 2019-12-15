@@ -73,3 +73,4 @@ SEI RELATIVITY
 | Week | Day  | Warm Up | Lesson | Lesson | Lesson| Homework|  
 |------| ---- | ------ | ------ | -------| -----|---------|
 10|1|[MongoDB Install](https://github.com/sei-relativity/Install-Mongo)|[Express](https://github.com/sei-relativity/lesson-w10d01-express)
+10|2|[]()|[Intro to Mongo & Mongoose](https://github.com/sei-relativity/lesson-w10d02-mongo-mongoose-intro)|||[Mongoose Vampires](https://github.com/sei-relativity/lab-w10d02-mongo-mongoose-intro)
